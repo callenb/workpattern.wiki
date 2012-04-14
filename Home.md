@@ -5,6 +5,7 @@ Simple addition and subtraction of minutes on dates taking account of real-life 
 This gem has the potential to serve as the engine for scheduling algorithms that are the core of products such as Microsoft Project and Oracle Primavera P6 as well as other applications that need to know when they can perform work and when they can’t.
 
 The mission (if you like) of Workpattern is to provide a Ruby Gem that can do the following as a minimum:
+
 * Define working and resting periods
 * Calculate a Date when a Duration in Minutes is added to, or subtracted from another Date
 * Calculate the number of working minutes between two Dates
