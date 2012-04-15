@@ -17,7 +17,7 @@ The mission (if you like) of Workpattern is to provide a Ruby Gem that can do th
 
 ## Getting Started
 
-The first step is to create a **Workpattern** to hold all the working and resting times.  I'll start in 2011 and let it run for 10 years.
+You can read all about usage here. The first step is to create a **Workpattern** to hold all the working and resting times.  I'll start in 2011 and let it run for 10 years.
 
   `mywp=Workpattern.new('My Workpattern',2011,10)`
 
