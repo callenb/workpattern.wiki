@@ -16,8 +16,8 @@
 
 `new_date=uk_holidays.calc(a_date,-45)` will subtract 45 minutes from the value of a_date.
 
-### Not Yet Implemented
-
 `uk_holidays.working?(a_date)` will return `true` if the date is a working time or `false` if it isn't
+
+### Not Yet Implemented
 
 `duration=uk_holidays.diff(a_date,another_date)` will return the number of working minutes between the two given dates.
