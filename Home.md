@@ -1,6 +1,7 @@
 ## Read This
 **I'm not confident that Workpattern is ready for production use.  Please just kick it around for now and tell me what is wrong with it or how to improve it.  I've added some things to the Issues list already.**
 
+email me at <workpattern@callenb.org>
 ## What?
 
 Simple addition and subtraction of minutes on dates taking account of real-life working and resting periods.
