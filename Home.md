@@ -35,9 +35,10 @@ then the days in the week have specific working and resting times using the *Wor
   `mywp.resting(:days =>:weekday, :from_time=>Workpattern.clock(12,0),:to_time=>Workpattern.clock(12,59))`
   `mywp.resting(:days =>:weekday, :from_time=>Workpattern.clock(18,0),:to_time=>Workpattern.clock(23,59))`
 
-Now we have the working and resting periods setup we can just add 32 hours as minutes (1920) to our date.
+Now we have the working and resting periods setup we can create our intial date ... 
 
   `mydate=DateTime.civil(2011,9,1,9,0)`
-  `result_date = mywp.calc(mydate,1920) # => 6/9/11@18:00`
 
-##
+... and just add 32 hours as minutes (1920) to our date.
+
+  `result_date = mywp.calc(mydate,1920) # => 6/9/11@18:00`
