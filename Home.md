@@ -8,7 +8,7 @@ The mission (if you like) of Workpattern is to provide a Ruby Gem that can do th
 
 * Define working and resting periods
 * Calculate a Date when a Duration in Minutes is added to, or subtracted from another Date
-* Calculate the number of working minutes between two Dates - **Not Yet Implemented**
+* Calculate the number of working minutes between two Dates
 * Return whether a particular Time is Working or Resting
 
 ## Install
