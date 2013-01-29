@@ -1,7 +1,3 @@
-## Read This
-**I'm not confident that Workpattern is ready for production use.  Please just kick it around for now and tell me what is wrong with it or how to improve it.  I've added some things to the Issues list already.**
-
-email me at <workpattern@callenb.org>
 ## What?
 
 Simple addition and subtraction of minutes on dates taking account of real-life working and resting periods.
@@ -42,3 +38,10 @@ Now we have the working and resting periods setup we can create our intial date 
 ... and just add 32 hours as minutes (1920) to our date.
 
   `result_date = mywp.calc(mydate,1920) # => 6/9/11@18:00`
+
+## Contact
+[email:      barrie@callenb.org](mailto:barrie@callenb.org)
+[twitter:    @callenb](http://twitter.com/callenb)
+[google+:    +callenb](https://plus.google.com/101264240414602712792/about)
+[Linked-In:  Barrie Callender](http://uk.linkedin.com/in/barriecallender)
+ 
