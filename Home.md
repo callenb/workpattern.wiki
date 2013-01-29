@@ -40,8 +40,8 @@ Now we have the working and resting periods setup we can create our intial date 
   `result_date = mywp.calc(mydate,1920) # => 6/9/11@18:00`
 
 ## Contact
-[email:      barrie@callenb.org](mailto:barrie@callenb.org)
-[twitter:    @callenb](http://twitter.com/callenb)
-[google+:    +callenb](https://plus.google.com/101264240414602712792/about)
-[Linked-In:  Barrie Callender](http://uk.linkedin.com/in/barriecallender)
+* [email:      barrie@callenb.org](mailto:barrie@callenb.org)
+* [twitter:    @callenb](http://twitter.com/callenb)
+* [google+:    +callenb](https://plus.google.com/101264240414602712792/about)
+* [Linked-In:  Barrie Callender](http://uk.linkedin.com/in/barriecallender)
  
