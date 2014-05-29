@@ -34,6 +34,4 @@ There are other parameters that can be specified as follows:
 
 `:work_type` - type of pattern is either working (1 or `Workpattern::WORK`) or resting (0 or `Workpattern::REST`).  Alternatively make use of the `working` or `resting` methods that will set this value for you.
 
-### Not Yet Implemented
-
 `duration=uk_holidays.diff(a_date,another_date)` will return the number of working minutes between the two given dates.
